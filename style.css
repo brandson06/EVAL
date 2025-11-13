@@ -1,82 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kalnia:wght@100..700&display=swap');
+
+
 /* RESSET */
 
-*{
+* {
     box-sizing: border-box;
     padding: 0;
     margin: 0;
+    font-family: "Inter", sans-serif;
+    font-size: 15px;
 }
 
+h1,
+h2,
+h3,
+h4 {
+    font-family: "Kalnia", serif;
+    font-weight: 400;
+}
+h1 {
+    font-size: 55px;
+
+}
+h2{
+    font-size: 25px;
+}
+h3 {
+    font-size: 15px;
+}
 
 
 /* ------------ LES CLASSES FLEX BOX --------------*/
- 
+
 .flex {
-display:flex;
-flex-wrap:wrap;
+    display: flex;
+    flex-wrap: wrap;
 }
- 
+
 /* alignement horizontale */
 .space-between {
-justify-content:space-between;
+    justify-content: space-between;
 }
- 
+
 .space-around {
-justify-content:space-around;
+    justify-content: space-around;
 }
- 
+
 .space-evenly {
-justify-content:space-evenly;
+    justify-content: space-evenly;
 }
- 
+
 .justify-center {
-justify-content:center;
+    justify-content: center;
 }
- 
+
 .flex-end {
-justify-content:flex-end;
+    justify-content: flex-end;
 }
- 
+
 .flex-start {
-justify-content:flex-start;
+    justify-content: flex-start;
 }
- 
+
 /* alignement verticale */
- 
+
 .align-center {
-align-items:center;
+    align-items: center;
 }
- 
-.align-end{
-align-items:end;
+
+.align-end {
+    align-items: end;
 }
- 
+
+.center {
+    text-align: center;
+}
+
 /* Gap */
- 
+
+.gap-50 {
+    gap: 50px;
+}
+
 .gap-12 {
-gap:12px;
+    gap: 12px;
 }
 
 /* SECTION HERO */
 
 .section-hero {
     background-image: url(asset/image\ 8.png);
-     background-repeat: no-repeat;
+    background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
     height: 100vh;
+    color: white;
 
 }
 
 
+.w100 {
+    width: 100%;
+}
 
-
+.w20 {
+    width: 20%;
+}
 
 .w33 {
-    width: 33px;
+    width: 33%;
 }
 
 a {
     text-decoration: none;
+}
+
+.w40 {
+    width: 40%;
 }
 
 .nodeco {
@@ -90,13 +130,23 @@ header {
     position: fixed;
     width: 100%;
     padding: 20px 50px;
+    color: white;
 }
 
-header a{
+header a {
     text-decoration: none;
-    font-weight: 600;
+    font-weight: 300;
     color: white;
 
+}
+
+
+.btnPrimary {
+    background-color: rgba(0, 0, 0, 0.432);
+    border-radius: 5px;
+    color: white;
+    padding: 10px 15px;
+    display: inline-block;
 }
 
 
@@ -108,4 +158,94 @@ header a{
 
 .marginTop80 {
     margin-top: 80px;
+}
+
+
+.bg-color {
+    background-color: #F2EAE4;
+}
+
+.padding2 {
+    padding: 64px 0;
+}
+
+.padding3 {
+    padding: 100px 0;
+}
+
+.bg-white {
+    background-color: white;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: #655649;
+    padding: 150px 0 64px 0;
+    color: white;
+
+}
+
+footer a {
+    color: white;
+}
+
+.margin-top-btn {
+    margin-top: 20px;
+}
+
+.w30 {
+    width: 30%;
+}
+
+.padding-carte {
+    padding: 30px;
+}
+
+.margin-top10 {
+    margin-top: 10px;
+}
+
+.bold {
+    font-weight: bold;
+}
+
+
+
+
+
+.margin-bottom {
+    margin-bottom: 100px;
+}
+
+.margin-bottom2 {
+    margin-bottom: 150px;
+}
+
+.margin-bottom-carte {
+    margin-bottom: 20px;
+}
+
+
+.margin-top {
+    margin-top: 100px;
+}
+
+.margin-bottom-cart2 {
+    margin-bottom: 60px;
+}
+
+.margin-top20 {
+    margin-top: 20px;
+}
+
+.margin-bottom10 {
+    margin-bottom: 10px;
+}
+
+input {
+    display: block;
+    margin-bottom: 16px;
+    padding: 15px9;
 }
