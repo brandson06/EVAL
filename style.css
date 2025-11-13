@@ -1,0 +1,111 @@
+/* RESSET */
+
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+
+
+/* ------------ LES CLASSES FLEX BOX --------------*/
+ 
+.flex {
+display:flex;
+flex-wrap:wrap;
+}
+ 
+/* alignement horizontale */
+.space-between {
+justify-content:space-between;
+}
+ 
+.space-around {
+justify-content:space-around;
+}
+ 
+.space-evenly {
+justify-content:space-evenly;
+}
+ 
+.justify-center {
+justify-content:center;
+}
+ 
+.flex-end {
+justify-content:flex-end;
+}
+ 
+.flex-start {
+justify-content:flex-start;
+}
+ 
+/* alignement verticale */
+ 
+.align-center {
+align-items:center;
+}
+ 
+.align-end{
+align-items:end;
+}
+ 
+/* Gap */
+ 
+.gap-12 {
+gap:12px;
+}
+
+/* SECTION HERO */
+
+.section-hero {
+    background-image: url(asset/image\ 8.png);
+     background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+
+}
+
+
+
+
+
+.w33 {
+    width: 33px;
+}
+
+a {
+    text-decoration: none;
+}
+
+.nodeco {
+    list-style-type: none;
+}
+
+/* HEADER */
+
+header {
+    background: transparent;
+    position: fixed;
+    width: 100%;
+    padding: 20px 50px;
+}
+
+header a{
+    text-decoration: none;
+    font-weight: 600;
+    color: white;
+
+}
+
+
+.container {
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.marginTop80 {
+    margin-top: 80px;
+}

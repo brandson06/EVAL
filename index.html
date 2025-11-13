@@ -5,16 +5,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-       <link
-      rel="stylesheet"
-      type="text/css"
-      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css"
-    />
-    <link
-      rel="stylesheet"
-      type="text/css"
-      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css"
-    />
+    <link rel="stylesheet" type="text/css"
+        href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css" />
+    <link rel="stylesheet" type="text/css"
+        href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css" />
     <link rel="stylesheet" type="text/css"
         href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css" />
     <link rel="stylesheet" type="text/css"
@@ -26,59 +20,74 @@
     <main>
 
         <!--HEADER-->
-        <header>
+        <header class="flex space-between align-center">
             <a href="">Clara Lenoir</a>
 
 
-            <nav>
-                <ul>
+            <nav >
+                <ul class="flex gap-12 nodeco">
                     <li>
                         <a href="">prestation</a>
                     </li>
                     <li>
                         <a href="">Galerie</a>
                     </li>
-                </ul>
-            </nav>
-
-            <nav>
-                <ul>
-                    <li><a href="">
+                    <li>
+                        <a href="">
+                            <i class="ph ph-linkedin-logo"></i>
                             <i></i>
-                        </a></li>
-                    <li><a href=""></a></li><i class="ph ph-instagram-logo"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href=""><i class="ph ph-instagram-logo"></i>
+                        </a>
+                    </li>
                 </ul>
             </nav>
-
 
 
         </header>
 
-        <!--SECTION 1-->
 
-        <section>
-            <div>
+
+
+
+
+        <!--SECTION HERO 1-->
+
+        <section class="section-hero flex align-center justify-center">
+            
+            <div class="w33">
                 <h2>Clara Lenoir</h2>
                 <h1>Photographie</h1>
                 <P>Capturer l’emotion, révéler la beauté du moment</P>
-                <a href=""></a>
+                <a href="">Réserver une séance</a>
             </div>
         </section>
 
+
+
+
+
+
+
+
+
+
         <!--SECTION 2-->
 
-        <section>
+        <section class="container marginTop80">
 
             <h2>Mes prestations</h2>
 
             <!--GRANDE DIV CONTENANT 3 PETITE DIV-->
 
-            <div>
+            <div class="flex space-between align-center">
 
                 <!--PREMIERE PETITE DIV-->
 
-                <div>
-                    <img src="" alt="">
+                <div class="w33">
+                    <img src="asset/prestation-portrait.png" alt="">
                     <h3>Portraits artistiques</h3>
                     <p>Des portraits uniques, réalisés en lumière naturelle ou en studio, pour exprimer votre
                         personnalité à travers l’image.</p>
@@ -86,16 +95,16 @@
 
                 <!--PETITE DIV2-->
 
-                <div>
-                    <img src="" alt="">
+                <div class="w33">
+                    <img src="asset/prestation-mariage.png" alt="">
                     <h3></h3>
                     <p></p>
                 </div>
 
                 <!--PETITE DIV 3-->
 
-                <div>
-                    <img src="" alt="">
+                <div class="w33">
+                    <img src="asset/prestation-professionel.png" alt="">
                     <h3>Shooting professionnel</h3>
                     <p>Des photos de qualité pour vos profils, sites web et supports de communication. Mettez votre
                         image au service de vos projets.</p>
@@ -113,40 +122,219 @@
         <section>
 
             <!--GRANDE DIV CONENANT 4 DIV-->
-            <div>
+            <div class="container">
                 <h2>Valeur ajoutées</h2>
 
-                <!--PREMIERE PETITE DIV-->
+                <div class="flex">
+                    <!--PREMIERE PETITE DIV-->
+
+                    <div>
+                        <img src="asset/humain.png" alt="">
+                        <P>Une approche humaine et bienveillante, pour des photos naturelles et pleines de vie</P>
+                    </div>
+
+                    <!--PETITE DIV 2-->
+                    <div>
+                        <img src="asset/technique.png" alt="">
+                        <p>Un savoir-faire technique au service de la créativité</p>
+                    </div>
+
+                    <!--PETITE DIV 3-->
+
+                    <div>
+                        <img src="asset/retouche.png" alt="">
+                        <p> Des retouches subtiles pour un rendu à la fois professionnel et authentique</p>
+                    </div>
+
+                    <!--PETITE DIV 4-->
+
+                    <div>
+                        <img src="asset/lieu.png" alt="">
+                        <p>Une flexibilité totale sur les lieux et les styles de prise de vue</p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!--SECTION 4-->
+
+        <section>
+
+            <h2>Galerie</h2>
+
+            <!--GRANDE DIC CONTENANT 4 PETITE DIV-->
+
+            <div>
+
+                <!--PETITE DIV 1-->
 
                 <div>
-                    <img src="" alt="">
-                    <P>Une approche humaine et bienveillante, pour des photos naturelles et pleines de vie</P>
+                    <img src="asset/portrait.png" alt="">
+
+                    <h3>Portraits en lumière naturelle</h3>
+                    <p>une série de portraits réalisés en extérieur, jouant avec la lumière du matin pour un rendu doux
+                        et poétique.</p>
                 </div>
 
                 <!--PETITE DIV 2-->
+
                 <div>
-                    <img src="" alt="">
-                    <p>Un savoir-faire technique au service de la créativité</p>
+                    <img src="asset/mariage2.png" alt="">
+
+                    <h3>Mariage d’Elodie et Maxime</h3>
+                    <P>Reportage photo complet, des préparatifs à la soirée, capturant les émotions et les petits
+                        détails d’une journée inoubliable.</P>
                 </div>
 
                 <!--PETITE DIV 3-->
 
                 <div>
-                    <img src="" alt="">
-                    <p> Des retouches subtiles pour un rendu à la fois professionnel et authentique</p>
+                    <img src="asset/corporate-novatech 2.png" alt="">
+
+                    <h3>Corporate – Équipe NovaTech</h3>
+                    <P>Shooting professionnel pour la communication interne et externe de l’entreprise, avec une mise en
+                        scène moderne et dynamique</P>
+
                 </div>
 
                 <!--PETITE DIV 4-->
 
                 <div>
-                    <img src="" alt="">
-                    <p>Une flexibilité totale sur les lieux et les styles de prise de vue</p>
+                    <img src="asset/voyage-islande.png" alt="">
+
+                    <h3>Voyage en Islande</h3>
+                    <p>Paysages majestueux, contrastes puissants et jeux de lumière au cœur des terres islandaises</p>
                 </div>
+
+            </div>
+
+
+
+        </section>
+
+        <!--DIV FINAL 5-->
+
+        <section>
+
+            <!--GRANDE PREMIERE-->
+            <div>
+
+                <h3>Témoignages Clients</h3>
+
+                <!--DIV CONTENANT LES TROIS CARTE-->
+
+
+                <div>
+
+                    <!--CARTE 1-->
+
+                    <div>
+                        <img src="asset/Amelie.png" alt="">
+
+
+                        <div>
+                            <h4>Amelie</h4>
+                            <p>Mariage</p>
+                            <i></i><i></i><i></i><i></i><i></i>
+                        </div>
+
+                        <p>Les photos de notre mariage sont magnifiques ! Clara a su saisir les émotions avec beaucoup
+                            de
+                            sensibilité. Chaque image raconte une histoire.</p>
+                    </div>
+
+                    <!--CARTE 2-->
+
+                    <div>
+
+                        <img src="asset/Julien.png" alt="">
+
+                        <div>
+                            <h4>Julien</h4>
+                            <p>Portrait professionnel</p>
+
+                            <i></i><i></i><i></i><i></i><i></i>
+
+                        </div>
+
+                        <p>Un super moment passé en séance ! Clara met à l’aise et sait diriger sans forcer.
+                            Résultat : des portraits naturels et percutants.</p>
+                    </div>
+
+                    <!--CARTE 3-->
+
+                    <div>
+
+                        <img src="asset/Nadia.png" alt="">
+
+                        <div>
+                            <h4>Nadia</h4>
+                            <p>Shooting famille</p>
+                            <i></i><i></i><i></i><i></i><i></i>
+                        </div>
+
+                        <p>Nous avons adoré la séance en extérieur. Les enfants se sont amusés et les photos sont
+                            pleines de
+                            vie et d’émotion.</p>
+                    </div>
+                </div>
+
             </div>
 
         </section>
     </main>
 
+    <!--FOOTER-->
+    <footer>
+
+        <div>
+
+            <!--DIV GAUCHE FOOTER-->
+            <div>
+                <h2>Pret va travailler ensemble</h2>
+
+                <P>
+                    Une idée, un projet, une envie de collaboration ?Contactez moi, je serai ravie d’en discuter et de
+                    voir
+                    comment avancer ensemble. Laissez votre adresse de messagerie je vous rapellerai dans les plus brefs
+                    délais
+                </P>
+
+                <h4>Clara</h4>
+
+                <!--LOGO RESEAUX SOCIAUX-->
+
+                <nav>
+                    <ul>
+                        <li>
+                            <a href="">
+                                <i class="ph ph-linkedin-logo"></i>
+                                <i></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href=""><i class="ph ph-instagram-logo"></i>
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+
+            </div>
+
+            <!--FOOTER DIV DROITE-->
+
+            <div>
+
+                <input type="text">
+                <input type="text">
+
+                <input type="text">
+            </Div>
+        </div>
+
+
+    </footer>
 </body>
 
 </html>
